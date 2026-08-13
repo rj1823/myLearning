@@ -43,7 +43,7 @@ for value in values:
     print(repr(value), "-> bool:", bool(value))
 
 for value in values:
-    if value is None
+    if value is None:
         print("None: No value was supplied")
     elif isinstance(value, str) and value == "":
         print("Empty string: text was supplied but it is empty")
